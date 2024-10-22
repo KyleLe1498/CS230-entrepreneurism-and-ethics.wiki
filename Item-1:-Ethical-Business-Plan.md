@@ -1,4 +1,4 @@
-1.A. 
+# 1.A. 
 
 The goal of my company, CustServer, is to create closed AI systems for different companies and brands with more singular or smaller purposes. Specifically, this would target smaller businesses with 24/7 customer support, by teaching these systems the policies, and to be an available support for customers wherever and whenever, without the need of a customer service representative, often a difficult aspect of running a small business, that cannot compete with larger chains in having an effective or multiple area customer service aspect developed.
 
