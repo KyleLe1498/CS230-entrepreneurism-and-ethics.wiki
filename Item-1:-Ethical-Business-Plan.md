@@ -30,6 +30,15 @@ background is able to experience fair treatment, leading to more accurate respon
 ## **3) App development concerns:**
 CustServer will achieve seamless, easy operation for small businesses through AI learning and minimal manual setup. The system must be developed to accommodate the specific needs of small business owners who may lack technical expertise or resources to manage complex customer service platforms. Developing a more general program could lead to features being missing, whereas developing a more complex system could mean that business owners may not fully understand it. Key stakeholders would include the small business owner, the customers using the AI for support, and any employees interacting with the system. Additionally, other parties, such as external vendors or partners relying on timely support, may also be impacted and are considered stakeholders.
 
+## **4) Customer Satisfaction Concerns:**
+CustServer will achieve a 30% increase in customer satisfaction ratings for small businesses using CustServer's AI support system within the first six months of implementation. A comprehensive customer feedback survey will be conducted for 100 small businesses, utilising CustServer’s AI system to measure satisfaction and effectiveness of the system. Small business owners who are key stakeholders include local retailers, service providers or online shops with less than 50 employees. These businesses may vary in ownership demographics, including gender and race, reflecting the entrepreneurship diversity.These businesses often operate on tight budgets and  focus on customer retention to maximise revenue. A higher customer satisfaction rating can lead to increased customer loyalty which will directly affect their profitability.
+Customers of small businesses are also stakeholders. The customer base may range from local community members to online shoppers of various age groups, income levels, and interests who are likely to appreciate responsive service. Improved support through CustServer’s AI will enhance their overall shopping experience, making them more likely to recommend the business to others. 
+CustServer’s AI Development Team, which is also a stakeholder, will be directly involved in analyzing feedback to refine the AI’s capabilities, ensuring it meets the specific needs of small businesses and their customers.
+Industry Associations and Local Business Organizations can also facilitate connections between CustServer and potential clients, which will go a long way in promoting the benefits of AI-driven customer support. Their endorsement can lend credibility to CustServer’s offerings.
+While not directly involved, government initiatives by the government to support small businesses may influence the adoption of innovative technologies like AI customer support and positive feedback from businesses using CustServer could contribute to favorable policies.
+By focusing on this OKR, CustServer can ensure that all stakeholders are engaged and that the service provided meets the needs of small businesses and their customers effectively.
+
+
 
 # C.2 Metrics:
 
@@ -52,6 +61,9 @@ While striving to reduce bias, potential issues can arise such as determining wh
 
 ## 3) 
 One important ethical issue regarding failure of the AI resulting in losses, and who should be held liable. I can relate this to many cases involving Tesla and their autopilot AI resulting in crashes and accidents possibly being fatal. For the most part, in these cases, Tesla, the provider of the AI, was not liable due to negligence in following instructions by their customers. In the case of the fatal crash of Walter Huang in 2018, however, a verdict was not issued and Tesla settled. This may not be a 1 to 1 comparison between our business, but I believe it can be compared. If setting up our AI is not straightforward, it could lead to problems that call into question who can be held liable. 
+
+## 4)
+For CustServer's objective of achieving an increase in customer satisfaction ratings through AI-driven support systems, several ethical issues may arise. This may include data privacy, transparency, and the potential for biased responses [1]. The ethical implications of these issues can be highlighted through scenarios where customers might unknowingly share sensitive information with the AI, which could lead to privacy breaches. The United States v. Jones case illustrates the complexities of privacy in the digital age, where the Supreme Court emphasized that "the Government's physical intrusion on Jones's property to gather information is a violation of the Fourth Amendment [2].” Similarly, data collected by CustServer’s AI could be perceived as invasive if users are not adequately informed about how their information is used.
 
 
 
