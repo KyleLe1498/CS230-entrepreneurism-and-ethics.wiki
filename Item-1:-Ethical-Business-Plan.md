@@ -3,61 +3,67 @@
 The goal of my company, CustServer, is to create closed AI systems for different companies and brands with more singular or smaller purposes. Specifically, this would target smaller businesses with 24/7 customer support, by teaching these systems the policies, and to be an available support for customers wherever and whenever, without the need of a customer service representative, often a difficult aspect of running a small business, that cannot compete with larger chains in having an effective or multiple area customer service aspect developed.
 
 
-## b.1
+# b.1
 
 Our goal for this company is to give small family businesses a more competitive edge in their respective products or specializations in the online medium, something that is not easily achievable with less manpower, or compared to businesses that can have customer support for things like order updates, technical support or other issues. 
 
-### b.2
+# b.2
 
 My idea came from noticing that many small businesses I worked at for minimum wage, often have little or no online presence, often citing lack of resources or budget to afford to do so.
 
-### b.3
+# b.3
 
 My key purposes and values for CustServer is to create a low maintenance and affordable solution for small family sized businesses to be able to have an online presence, a medium that many prefer to use for their online purchasing primarily. My values are in being a tool to prop up small businesses to compete more evenly in present day America.
 1.b.4
 
-#### c.1
+# c.1
 
-**1) Customer privacy concerns:**
+## **1) Customer privacy concerns:**
 My OKR is to guarantee the anonymity of our users, and businesses remain, even if we are given the knowledge, but are unable to sell or market such data by making the data unable to be accessed by us developers, towards the other stakeholders, the individuals or businesses by us. For the individual side, I propose that in setting up the data per user in a system, that rather than organizing data of users by individuals, we are only privy to data that is given in demographic or overall statistics, like age or race, as a whole rather than seeing an individual’s name, and all aspects relating with that individual by itself. By doing this, our company can utilize the data and improve our system with our results, while preventing any ability to market or sell individual’s data or compromising customer’s privacy.
 For Business owners, I plan to have the machine learning algorithm learn to work with the business owner without us setting up the system ourselves, instead making it able to learn from whatever customer policies already exist, or data from prior customers to help shape it rather than us creating the system or feeding information to give the business owners the privacy they need to continue having their unique business designs or trade secrets.
 Of the three stakeholders, the customers and business owners are hardly related, with only us collecting anonymous data to help improve the system. The business owner and company are related in the traditional business sense, with the added middle man of the AI system, which hopefully will be viewed as an unbiased and impartial support, almost a tool. The business owner and company are related in the regard that business owners have the rational fear of us having access to their trade secrets and private details, that we will try to avoid having access or ability to figure out from data we collect for our business model’s improvement.
 
-**2) AI Bias concerns:**
+## **2) AI Bias concerns:**
 One primary objective of Custserver will be to reduce bias in it’s AI system to ensure fair support for all users. Over the years the use of AI have continued to grow and can now be very beneficial in different aspects of life. As it continues to play a bigger role in our lives, it’s crucial to make sure these systems do not favor certain groups of people over others. By eliminating said bias, businesses are able to thrive in their customer service department and focus on other necessities their business need. Another key stakeholder are end customers. Perhaps the most affect group, end customers are impacted by bias since it directly affects their experience with other businesses. By removing bias, any customer regardless of their
 background is able to experience fair treatment, leading to more accurate responses as well as less frustration on both parties. Finally CustServer benefits much from achieving this goal. Reducing prejudice in it’s system promotes the business’s standing as provider of superior customer service solutions. Furthermore, this enables CustServe to gain more clientelle that values equity and diversity and ultimately grow as a business.
 
-**3) App development concerns:**
+## **3) App development concerns:**
 CustServer will achieve seamless, easy operation for small businesses through AI learning and minimal manual setup. The system must be developed to accommodate the specific needs of small business owners who may lack technical expertise or resources to manage complex customer service platforms. Developing a more general program could lead to features being missing, whereas developing a more complex system could mean that business owners may not fully understand it. Key stakeholders would include the small business owner, the customers using the AI for support, and any employees interacting with the system. Additionally, other parties, such as external vendors or partners relying on timely support, may also be impacted and are considered stakeholders.
 
 
-1.C.2 Metrics:
+# C.2 Metrics:
 
-1)
+## 1)
 
-2)
+## 2)
 
-3) To monitor effectiveness we can track small business satisfaction through surveys post-setup and during the early stages of AI use to ensure it’s easy to configure. We can also monitor the number of support tickets related to setup issues to help gauge where users encounter challenges. Ideally, we would want customer satisfaction to be 100%, as we only focus on a small amount of business at a time.
+## 3) To monitor effectiveness we can track small business satisfaction through surveys post-setup and during the early stages of AI use to ensure it’s easy to configure. We can also monitor the number of support tickets related to setup issues to help gauge where users encounter challenges. Ideally, we would want customer satisfaction to be 100%, as we only focus on a small amount of business at a time.
 
 
-1.C.3 Ethical Impacts / Issues
+# C.3 Ethical Impacts / Issues
 
-1) Based on [1] stating that there are moral standards of right of privacy even if they aren’t strictly outlined. Examples stated in [2] stating the court must, “assur[e] preservation of that degree of
+## 1) 
+Based on [1] stating that there are moral standards of right of privacy even if they aren’t strictly outlined. Examples stated in [2] stating the court must, “assur[e] preservation of that degree of
 privacy against government that existed when the Fourth Amendment was adopted”. This means that the expectation of the right to privacy even if in public, that they shouldn’t be tracked or be heavily scrutinized even if in public, the action of knowing an individual’s location or activities without their knowledge is a breach of privacy and therefore a violation of the Fourth Amendment. Likewise, to prevent our data collection from allowing us to make conclusions or make connections to finding trade secrets or personal details that we should not be privy or able to find out. To do this, I propose that we keep the data sent to us from the ML systems regarding the business aspect is first sent to the business owners as a stakeholder, before being sent to us three days later, with him being able to either tell us to filter out certain data, or the ML to remove certain data to be sent to us if he deems it to be invasive, personal or too revealing. To protect our customer stakeholders, we could make the data or information gained open source, and listed or accessible through either the business’s website or public means so people can be aware of how much anonymity is given as a member, and whether they feel compromised.
 
-2) While striving to reduce bias, potential issues can arise such as determining what fairness means for diverse groups. Ethical issues may arise if the AI system favors one group while attempting to solve bias for another. For example if we consider our Ai has been trained to handle requests from english customers, people from non-english ethnical backgrounds will certainly have massive disappointed when trying to use it. Mentioned in [1], “The artificial intelligence system was trained on data submitted by applicants over a 10-year period, much of which came from men, it claimed. Reuters was told by members of the team working on it that the system effectively taught itself that male candidates were preferable.” From this excerpt we can concur that when systems are trained on past data, it can learn to adapt existing inequalities.
+## 2) 
+While striving to reduce bias, potential issues can arise such as determining what fairness means for diverse groups. Ethical issues may arise if the AI system favors one group while attempting to solve bias for another. For example if we consider our Ai has been trained to handle requests from english customers, people from non-english ethnical backgrounds will certainly have massive disappointed when trying to use it. Mentioned in [1], “The artificial intelligence system was trained on data submitted by applicants over a 10-year period, much of which came from men, it claimed. Reuters was told by members of the team working on it that the system effectively taught itself that male candidates were preferable.” From this excerpt we can concur that when systems are trained on past data, it can learn to adapt existing inequalities.
 
-3) One important ethical issue regarding failure of the AI resulting in losses, and who should be held liable. I can relate this to many cases involving Tesla and their autopilot AI resulting in crashes and accidents possibly being fatal. For the most part, in these cases, Tesla, the provider of the AI, was not liable due to negligence in following instructions by their customers. In the case of the fatal crash of Walter Huang in 2018, however, a verdict was not issued and Tesla settled. This may not be a 1 to 1 comparison between our business, but I believe it can be compared. If setting up our AI is not straightforward, it could lead to problems that call into question who can be held liable. 
+## 3) 
+One important ethical issue regarding failure of the AI resulting in losses, and who should be held liable. I can relate this to many cases involving Tesla and their autopilot AI resulting in crashes and accidents possibly being fatal. For the most part, in these cases, Tesla, the provider of the AI, was not liable due to negligence in following instructions by their customers. In the case of the fatal crash of Walter Huang in 2018, however, a verdict was not issued and Tesla settled. This may not be a 1 to 1 comparison between our business, but I believe it can be compared. If setting up our AI is not straightforward, it could lead to problems that call into question who can be held liable. 
 
 
 
-1.C.4 Ethical Safeguards
+# C.4 Ethical Safeguards
 
-1) Based on [3], they state, “to strive to comply with ethical design and... to protect the privacy of others”, showing that they strongly value the right of privacy in which we must uphold to protect and maximize the anonymity of customers and the right of privacy of the business owner. One good way would be consulting a data analyst as a consultant to provide possible ways to present or gather data in both a moral and reasonable way for us to use for only system improvement gain, no ability to be marketable, from both customers and business owners. In addition, we could require a certain minimum number of customer entries per sending that data to us and being viewable, as to decrease chances of small data sets from allowing customers to have more anonymity among samples, and decide the sample size based on the analyst’s view or expertise to decide such recommended sample size. For business owners, such consultants can advise which data is reasonable to gain, and which data is useful/important to help us improve as a company. We can best measure our ethical safeguard’s success if both the company and the customers have no issue with the data they are included in is not revealing or is a model that is easily scalable as we take on new companies, with each being more than accepting of the data gathered from customers and the business.
+## 1) 
+Based on [3], they state, “to strive to comply with ethical design and... to protect the privacy of others”, showing that they strongly value the right of privacy in which we must uphold to protect and maximize the anonymity of customers and the right of privacy of the business owner. One good way would be consulting a data analyst as a consultant to provide possible ways to present or gather data in both a moral and reasonable way for us to use for only system improvement gain, no ability to be marketable, from both customers and business owners. In addition, we could require a certain minimum number of customer entries per sending that data to us and being viewable, as to decrease chances of small data sets from allowing customers to have more anonymity among samples, and decide the sample size based on the analyst’s view or expertise to decide such recommended sample size. For business owners, such consultants can advise which data is reasonable to gain, and which data is useful/important to help us improve as a company. We can best measure our ethical safeguard’s success if both the company and the customers have no issue with the data they are included in is not revealing or is a model that is easily scalable as we take on new companies, with each being more than accepting of the data gathered from customers and the business.
 
-2) One key solution to reduce AI bias at CustServer is to ensure that the AI system is trained on a diverse and representative dataset. This safeguard involves collaborating with ethical AI experts, data scientists, and industry stakeholders to manage data that reflects various demographics, including race, gender, income, and language. By using diverse data, the AI can make more equitable decisions, reducing the risk of favoring certain groups over others.
+## 2) 
+One key solution to reduce AI bias at CustServer is to ensure that the AI system is trained on a diverse and representative dataset. This safeguard involves collaborating with ethical AI experts, data scientists, and industry stakeholders to manage data that reflects various demographics, including race, gender, income, and language. By using diverse data, the AI can make more equitable decisions, reducing the risk of favoring certain groups over others.
 
-3) To reduce the risks for small business owners, CustServer should include a guided, user-friendly AI setup process with detailed error-checking features to ensure that the AI is configured correctly. We start with an interactive interface that guides users through step-by-step configuration with easy-to-understand options for tailoring the AI to their specific customer service needs. We can also have built-in testing tools that simulate customer interactions to ensure that the AI is functioning as intended before going live. We have to make sure that we allow business owners to easily intervene or manually override the AI when complex queries arise, which can help prevent costly errors.
+## 3)
+To reduce the risks for small business owners, CustServer should include a guided, user-friendly AI setup process with detailed error-checking features to ensure that the AI is configured correctly. We start with an interactive interface that guides users through step-by-step configuration with easy-to-understand options for tailoring the AI to their specific customer service needs. We can also have built-in testing tools that simulate customer interactions to ensure that the AI is functioning as intended before going live. We have to make sure that we allow business owners to easily intervene or manually override the AI when complex queries arise, which can help prevent costly errors.
 This safeguard would include consultation from UI/UX experts to design an intuitive interface and AI experts to ensure the system’s stability and testing mechanisms. Additionally, ethical AI experts could be consulted to ensure that the process minimizes risks to the SBO and ensures that liability isn’t shifted unfairly to the business owner.
 For our implementation we should develop and release regular updates to the AI’s setup and error-checking capabilities based on user feedback to reduce the risk of faulty configurations. At the start we can partner with small businesses to beta-test the product and adjust based on real-world use cases. 
 One reference that supports this safeguard is the paper published by Microsoft titled “Guidelines for Human-AI Interaction”[1], which claims that AI systems should prioritize ease of use, user control, and clear feedback mechanisms.
