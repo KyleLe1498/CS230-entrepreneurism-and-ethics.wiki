@@ -90,7 +90,7 @@ Purpose/Values/Mission: what is the purpose, values, and mission?
 Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
 C. Strategy with Ethical Impacts AND Ethical Safeguards: for the next 3 to 5 years you will create a list of OKRs w/ metrics AND also evaluate each in terms of potential ethical impacts/issues. You should have a minimum of 3 ORKs
 
-##4) To address the ethical impacts identified in the OKR, CustServer will implement several key safeguards aimed at enhancing transparency, protecting user privacy, and ensuring ethical data usage [3].
+## 4) To address the ethical impacts identified in the OKR, CustServer will implement several key safeguards aimed at enhancing transparency, protecting user privacy, and ensuring ethical data usage [3].
 Safeguard 1: Transparency Indicators
 To ensure that customers are aware of how their data is being used, CustServer will implement both auditory and visual indicators when data is being collected [4]. This can include Auditory Alerts which is an announcement stating that data collection is occurring and Visual Indicators which is a blinking light on the user interface that activates when the AI is processing or recording interactions.
 To design these indicators, we will engage UI/UX Designers. This is to ensure that the indicators are user-friendly and do not interfere with the overall customer experience. We will also use Ethical Experts to provide insight into privacy considerations and user perception.
