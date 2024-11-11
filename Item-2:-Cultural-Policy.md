@@ -1,11 +1,16 @@
 Item 2 : Cultural Policy (minimum 300 words)
 (please keep these section/sub-section names exactly to facilitate peer reviewing).
 2.A
-
+We view this company as a company that advocates or supports small businesses, which struggle with the monopolization and scaling advantage large companies can utilize, which our business can eliminate a large factor or aspect that small businesses have to worry about or cannot compete with in a effective equivalence financially efficiently. As such, our core values are creating a customer service that we have little to no reason to alter or affect the company's business once we successful launch the project for them, and allowing them to control the service with little difficulty or interaction with us to keep their confidentiality as a business to the maximum. Once we successfully launch the project for the customer, we would be proud as a company to not be thought of or little interaction between our businesses, as our service should be hands off once completed. 
 2.B
-
+We love the ability to encourage more individualism and support unique opportunities to succeed, and the effects of industrialization and the standardization of people, who lose the ability to voice themselves. Our company is not a solution, but instead another tool for businesses to utilize, to further their own passions as a business, which allows us to succeed as a business.
 2.C
-
+1. Transparency
+2. Opportunism
+3. Individualism
+4. Customer Controlled Service
+5. Hands Off Design
+6. 
 
 
 
