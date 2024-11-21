@@ -2,11 +2,18 @@ Item 3 : Ethics Policy (minimum 500 words)
 (please keep these section/sub-section names exactly to facilitate peer reviewing).
 
 3A. **Core Items of our Ethics Policy:**
-1. **Fairness**
+1. **Fairness: **
 Our company is committed to creating AI systems that treat all customers fairly, without discrimination or bias. Our systems will be designed to minimize biases related to gender, race, socioeconomic status, or other factors. 
 
-2. **Privacy and Data Protection**
+2. **Privacy and Data Protection: **
 CustServer is committed to safeguarding the privacy of our customers’ data. All customer data used by AI systems will be heavily protected. Personal information will only used for its intended purpose and never sold to third parties.
+
+**3. Accountability:**
+CustServer takes full responsibility for the actions of our AI systems. In the event that an AI makes an error or causes harm, we will ensure clear accountability mechanisms are in place. 
+
+**4. Continuous Learning and Improvement:**
+Ai will be constantly monitored and improved to ensure its performance remains accurate, ethical, and aligned with our values. We will regularly review the ethical implications of our technology and make updates as necessary.
+
 
 
 
