@@ -1,5 +1,4 @@
-Item 3 : Ethics Policy (minimum 500 words)
-(please keep these section/sub-section names exactly to facilitate peer reviewing).
+Item 3 : Ethics Policy
 
 3A. **Core Items of our Ethics Policy:**
 
@@ -43,9 +42,3 @@ Additionally, Wallach has extensively researched the need for AI systems to be t
 One of Wallach’s main areas of expertise is in the concept of "moral agency" in machines. He has studied how AI systems can be designed to reflect ethical decision-making, even though they lack human moral reasoning. For CustServer, this could mean ensuring that its AI systems handle customer inquiries not only with efficiency but also in a way that respects fairness, empathy, and non-bias. Wallach’s contributions would help CustServer avoid the risks of algorithmic bias or unfair treatment, ensuring that the AI systems treat all customers equitably, regardless of their background.
 Finally, Wallach’s broader research on the societal implications of AI makes him an ideal advisor for CustServer. As AI becomes a bigger part of daily life, Wallach’s insights into the human rights and societal impacts of these technologies can help CustServer navigate its role in the larger tech ecosystem. His work will help the company avoid negative consequences, such as reinforcing inequality or undermining trust in AI systems, while ensuring that CustServer’s technology contributes positively to the digital economy.
 In summary, Wendell Wallach would bring a crucial perspective on the ethical deployment of AI to CustServer. His deep knowledge of AI ethics, transparency, and moral decision-making would help guide the company in building AI systems that are not only effective but also fair, responsible, and aligned with human values. Wallach’s contributions would help CustServer make sure its AI-driven customer service system operates with both technical competence and a strong commitment to ethical principles.
-
-
-
-
-A. Core Items - Enumerate the core items in your ethics policy and give details of each policy item and its meaning.
-B. Board - List 3 real people (maybe tech leaders) that you want on your board, a brief bio, AND why you chose them for the board. (write in full paragraphs not bullets). ALL members should have some experience in the tech sector of your company (e.g. cybersecurity or say gaming). AT LEAST 2 must be experts/have significant experience in ethics DIRECTLY related to your company's tech sector.
