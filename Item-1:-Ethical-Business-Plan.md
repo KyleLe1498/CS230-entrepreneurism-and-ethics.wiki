@@ -19,6 +19,8 @@ My key purposes and values for CustServer is to create a low maintenance and aff
 
 ## 4.Key Questions: 
 
+My key questions for this startup is "are we serving the businesses that we created this business to support?" and "is this feature or policy was plan to add beneficial and ethical to add?". At any point in time of this business operating, we need to check ourselves and make sure we act or change our company that is ethical a has legitimate reasoning in line with our business plan.
+
 # C. Strategy with Ethical Impacts AND Ethical Safeguards
 
 ## **1) Customer privacy concerns:**
