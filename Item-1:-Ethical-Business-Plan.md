@@ -5,15 +5,15 @@ The goal of my company, CustServer, is to create closed AI systems for different
 
 # B. Long-Term Vision Statement
 
-# 1. Goal:
+## 1. Goal:
 
 Our goal for this company is to give small family businesses a more competitive edge in their respective products or specializations in the online medium, something that is not easily achievable with less manpower, or compared to businesses that can have customer support for things like order updates, technical support or other issues. 
 
-# 2.Idea Origination:
+##  2.Idea Origination:
 
 My idea came from noticing that many small businesses I worked at for minimum wage, often have little or no online presence, often citing lack of resources or budget to afford to do so.
 
-# 3.Purpose/Values/Mission:
+## 3.Purpose/Values/Mission:
 
 My key purposes and values for CustServer is to create a low maintenance and affordable solution for small family sized businesses to be able to have an online presence, a medium that many prefer to use for their online purchasing primarily. My values are in being a tool to prop up small businesses to compete more evenly in present day America.
 1.b.4
