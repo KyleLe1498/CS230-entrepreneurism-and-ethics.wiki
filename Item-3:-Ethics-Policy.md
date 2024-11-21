@@ -2,6 +2,7 @@ Item 3 : Ethics Policy (minimum 500 words)
 (please keep these section/sub-section names exactly to facilitate peer reviewing).
 
 3A. **Core Items of our Ethics Policy:**
+
 **1. Fairness:**
 Our company is committed to creating AI systems that treat all customers fairly, without discrimination or bias. Our systems will be designed to minimize biases related to gender, race, socioeconomic status, or other factors. 
 
