@@ -19,7 +19,7 @@ My key purposes and values for CustServer is to create a low maintenance and aff
 
 ## 4.Key Questions: 
 
-# c.1
+# C. Strategy with Ethical Impacts AND Ethical Safeguards
 
 ## **1) Customer privacy concerns:**
 My OKR is to guarantee the anonymity of our users, and businesses remain, even if we are given the knowledge, but are unable to sell or market such data by making the data unable to be accessed by us developers, towards the other stakeholders, the individuals or businesses by us. For the individual side, I propose that in setting up the data per user in a system, that rather than organizing data of users by individuals, we are only privy to data that is given in demographic or overall statistics, like age or race, as a whole rather than seeing an individual’s name, and all aspects relating with that individual by itself. By doing this, our company can utilize the data and improve our system with our results, while preventing any ability to market or sell individual’s data or compromising customer’s privacy.
