@@ -16,7 +16,8 @@ My idea came from noticing that many small businesses I worked at for minimum wa
 ## 3.Purpose/Values/Mission:
 
 My key purposes and values for CustServer is to create a low maintenance and affordable solution for small family sized businesses to be able to have an online presence, a medium that many prefer to use for their online purchasing primarily. My values are in being a tool to prop up small businesses to compete more evenly in present day America.
-1.b.4
+
+## 4.Key Questions: 
 
 # c.1
 
