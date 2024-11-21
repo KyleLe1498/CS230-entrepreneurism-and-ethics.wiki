@@ -47,7 +47,7 @@ By focusing on this OKR, CustServer can ensure that all stakeholders are engaged
 
 
 
-# C.2 Metrics:
+## 2.Metrics:
 
 ## 1)
 
@@ -57,47 +57,40 @@ By focusing on this OKR, CustServer can ensure that all stakeholders are engaged
 To monitor effectiveness we can track small business satisfaction through surveys post-setup and during the early stages of AI use to ensure it’s easy to configure. We can also monitor the number of support tickets related to setup issues to help gauge where users encounter challenges. Ideally, we would want customer satisfaction to be 100%, as we only focus on a small amount of business at a time.
 
 
-# C.3 Ethical Impacts / Issues
+## 3.Ethical Impacts / Issues
 
-## 1) 
+1) 
 Based on [1] stating that there are moral standards of right of privacy even if they aren’t strictly outlined. Examples stated in [2] stating the court must, “assur[e] preservation of that degree of
 privacy against government that existed when the Fourth Amendment was adopted”. This means that the expectation of the right to privacy even if in public, that they shouldn’t be tracked or be heavily scrutinized even if in public, the action of knowing an individual’s location or activities without their knowledge is a breach of privacy and therefore a violation of the Fourth Amendment. Likewise, to prevent our data collection from allowing us to make conclusions or make connections to finding trade secrets or personal details that we should not be privy or able to find out. To do this, I propose that we keep the data sent to us from the ML systems regarding the business aspect is first sent to the business owners as a stakeholder, before being sent to us three days later, with him being able to either tell us to filter out certain data, or the ML to remove certain data to be sent to us if he deems it to be invasive, personal or too revealing. To protect our customer stakeholders, we could make the data or information gained open source, and listed or accessible through either the business’s website or public means so people can be aware of how much anonymity is given as a member, and whether they feel compromised.
 
-## 2) 
+2) 
 While striving to reduce bias, potential issues can arise such as determining what fairness means for diverse groups. Ethical issues may arise if the AI system favors one group while attempting to solve bias for another. For example if we consider our Ai has been trained to handle requests from english customers, people from non-english ethnical backgrounds will certainly have massive disappointed when trying to use it. Mentioned in [1], “The artificial intelligence system was trained on data submitted by applicants over a 10-year period, much of which came from men, it claimed. Reuters was told by members of the team working on it that the system effectively taught itself that male candidates were preferable.” From this excerpt we can concur that when systems are trained on past data, it can learn to adapt existing inequalities.
 
-## 3) 
+3) 
 One important ethical issue regarding failure of the AI resulting in losses, and who should be held liable. I can relate this to many cases involving Tesla and their autopilot AI resulting in crashes and accidents possibly being fatal. For the most part, in these cases, Tesla, the provider of the AI, was not liable due to negligence in following instructions by their customers. In the case of the fatal crash of Walter Huang in 2018, however, a verdict was not issued and Tesla settled. This may not be a 1 to 1 comparison between our business, but I believe it can be compared. If setting up our AI is not straightforward, it could lead to problems that call into question who can be held liable. 
 
-## 4)
+4)
 For CustServer's objective of achieving an increase in customer satisfaction ratings through AI-driven support systems, several ethical issues may arise. This may include data privacy, transparency, and the potential for biased responses [1]. The ethical implications of these issues can be highlighted through scenarios where customers might unknowingly share sensitive information with the AI, which could lead to privacy breaches. The United States v. Jones case illustrates the complexities of privacy in the digital age, where the Supreme Court emphasized that "the Government's physical intrusion on Jones's property to gather information is a violation of the Fourth Amendment [2].” Similarly, data collected by CustServer’s AI could be perceived as invasive if users are not adequately informed about how their information is used.
 
 
 
-# C.4 Ethical Safeguards
+## 4.Ethical Safeguards
 
-## 1) 
+1) 
 Based on [3], they state, “to strive to comply with ethical design and... to protect the privacy of others”, showing that they strongly value the right of privacy in which we must uphold to protect and maximize the anonymity of customers and the right of privacy of the business owner. One good way would be consulting a data analyst as a consultant to provide possible ways to present or gather data in both a moral and reasonable way for us to use for only system improvement gain, no ability to be marketable, from both customers and business owners. In addition, we could require a certain minimum number of customer entries per sending that data to us and being viewable, as to decrease chances of small data sets from allowing customers to have more anonymity among samples, and decide the sample size based on the analyst’s view or expertise to decide such recommended sample size. For business owners, such consultants can advise which data is reasonable to gain, and which data is useful/important to help us improve as a company. We can best measure our ethical safeguard’s success if both the company and the customers have no issue with the data they are included in is not revealing or is a model that is easily scalable as we take on new companies, with each being more than accepting of the data gathered from customers and the business.
 
-## 2) 
+2) 
 One key solution to reduce AI bias at CustServer is to ensure that the AI system is trained on a diverse and representative dataset. This safeguard involves collaborating with ethical AI experts, data scientists, and industry stakeholders to manage data that reflects various demographics, including race, gender, income, and language. By using diverse data, the AI can make more equitable decisions, reducing the risk of favoring certain groups over others.
 
-## 3)
+3)
 To reduce the risks for small business owners, CustServer should include a guided, user-friendly AI setup process with detailed error-checking features to ensure that the AI is configured correctly. We start with an interactive interface that guides users through step-by-step configuration with easy-to-understand options for tailoring the AI to their specific customer service needs. We can also have built-in testing tools that simulate customer interactions to ensure that the AI is functioning as intended before going live. We have to make sure that we allow business owners to easily intervene or manually override the AI when complex queries arise, which can help prevent costly errors.
 This safeguard would include consultation from UI/UX experts to design an intuitive interface and AI experts to ensure the system’s stability and testing mechanisms. Additionally, ethical AI experts could be consulted to ensure that the process minimizes risks to the SBO and ensures that liability isn’t shifted unfairly to the business owner.
 For our implementation we should develop and release regular updates to the AI’s setup and error-checking capabilities based on user feedback to reduce the risk of faulty configurations. At the start we can partner with small businesses to beta-test the product and adjust based on real-world use cases. 
 One reference that supports this safeguard is the paper published by Microsoft titled “Guidelines for Human-AI Interaction”[1], which claims that AI systems should prioritize ease of use, user control, and clear feedback mechanisms.
 
 
-A. Company Name of Fictitious Company (make it a name you would like --treat this like a real startup). Remember this must be a tech company.
-B. Long-Term Vision Statement - write in full paragraphs not bullets a statement that addresses each of the questions below.
-Goals: what are the goals?
-Idea Origination: where did your idea come from ( a class, a job, a need)?
-Purpose/Values/Mission: what is the purpose, values, and mission?
-Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
-C. Strategy with Ethical Impacts AND Ethical Safeguards: for the next 3 to 5 years you will create a list of OKRs w/ metrics AND also evaluate each in terms of potential ethical impacts/issues. You should have a minimum of 3 ORKs
 
-## 4)
+4)
 To address the ethical impacts identified in the OKR, CustServer will implement several key safeguards aimed at enhancing transparency, protecting user privacy, and ensuring ethical data usage [3].
 Safeguard 1: Transparency Indicators
 To ensure that customers are aware of how their data is being used, CustServer will implement both auditory and visual indicators when data is being collected [4]. This can include Auditory Alerts which is an announcement stating that data collection is occurring and Visual Indicators which is a blinking light on the user interface that activates when the AI is processing or recording interactions.
