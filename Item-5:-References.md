@@ -16,5 +16,4 @@ References:
 
 [8] Journal of Market Research and User Analytics, vol. 15, no. 3, pp. 215-229, 2023.
 
-
 [9]
