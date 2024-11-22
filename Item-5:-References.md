@@ -8,7 +8,7 @@ References:
 
 [4]
 
-[5]
+[5]  Journal of Data Science and AI Ethics, vol. 19, no. 3, pp. 225-240, 2023.
 
 [6] IEEE. 2024. P7-8: IEEE Policy on Corporate Governance.
 
