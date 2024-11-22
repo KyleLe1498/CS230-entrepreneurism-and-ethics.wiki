@@ -46,7 +46,7 @@ By focusing on this OKR, CustServer can ensure that all stakeholders are engaged
 
 ## 2.Metrics:
 
-* **Secure Data Access Rate: **The goal is to achive a 100% rate in secure access, ensuring all data is protected
+* **Secure Data Access Rate:** The goal is to achive a 100% rate in secure access, ensuring all data is protected
 * **Bias Reduction:** Another objective is to measure the reduction in customer complaints across different diverse groups and aim for a 30% increase in customer satisfaction.
 * **Liability:** Finally, we would like to achieve a 100% rate of resolving potential issues to maintain a trust with our customers.
 
