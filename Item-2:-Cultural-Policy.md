@@ -2,11 +2,11 @@
 
 We view this company as a company that advocates or supports small businesses, which struggle with the monopolization and scaling advantage large companies can utilize as they monopolize an industry, which our business can eliminate a large factor or aspect that small businesses have to worry about or cannot compete with in a effective equivalence while being financially realistic. As such, our core values are creating a customer service that we have little to no reason to alter or affect the company's business once we successful launch the project for them, and allowing them to control the service with little difficulty or interaction with us to keep their confidentiality as a business to the maximum. Once we successfully launch the project for the customer, we would be proud as a company to not be thought of or little interaction between our businesses, as our service should be hands off once completed. 
 
-**B. Motivation**
+## **B. Motivation**
 
 We love the ability to encourage more individualism and support unique opportunities to succeed, and the effects of industrialization and the standardization of people, who lose the ability to voice themselves. Our company is not a solution, but instead another tool for businesses to utilize, to further their own passions as a business, which allows us to succeed as a business. If we look at our business maybe five years after its conception and see that we are focused on introducing new customers, or businesses, to our product rather than worrying of dealing with existing customers, we succeeded at our initial goals as a business, in our strategy to both expand, and scale from the beginning goals. In addition, the goal of lack of interference once we get a business running in our transparency of data collection, is to see a lack of worry or complaint from both the customer and the business owner, and if we lose few to no customers due to the privacy worries that our AI collects, we also succeed in this aspect.
 
-**C. Summary**
+### **C. Summary**
 
 1. Transparency
 2. Opportunism
