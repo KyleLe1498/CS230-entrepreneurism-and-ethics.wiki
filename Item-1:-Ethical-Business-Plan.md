@@ -46,12 +46,9 @@ By focusing on this OKR, CustServer can ensure that all stakeholders are engaged
 
 ## 2.Metrics:
 
-## 1)
-
-## 2)
-
-## 3) 
-To monitor effectiveness we can track small business satisfaction through surveys post-setup and during the early stages of AI use to ensure it’s easy to configure. We can also monitor the number of support tickets related to setup issues to help gauge where users encounter challenges. Ideally, we would want customer satisfaction to be 100%, as we only focus on a small amount of business at a time.
+* **Secure Data Access Rate: **The goal is to achive a 100% rate in secure access, ensuring all data is protected
+* **Bias Reduction: ** Another objective is to measure the reduction in customer complaints across different diverse groups and aim for a 30% increase in customer satisfaction.
+* **Liability:** Finally, we would like to achieve a 100% rate of resolving potential issues to maintain a trust with our customers.
 
 
 ## 3.Ethical Impacts / Issues
