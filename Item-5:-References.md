@@ -1,4 +1,5 @@
 References:
+
 [1] United States v. Jones, 565 U.S. 400 (2012).
 
 [2] Cornell Law School, “Supreme Court of the United States: 10-1259,” .
