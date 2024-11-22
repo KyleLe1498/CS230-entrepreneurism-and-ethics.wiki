@@ -18,7 +18,7 @@ Ai will be constantly monitored and improved to ensure its performance remains a
 
 ## **B. Board:**
 
-### **Dr. Fei-Fei Li:**
+### **Dr. Fei-Fei Li**
 
 Leading computer scientist and AI researcher Dr. Fei-Fei Li is renowned for co-creating ImageNet and revolutionizing computer vision. Her research spans cognitively inspired AI, robotic learning, and intelligent systems for healthcare, where privacy and ethical considerations are paramount. As co-director of Stanford’s Human-Centered AI Institute, Dr. Li is deeply committed to advancing AI technologies that prioritize human values, fairness, and trust.
 CustServer’s core focus on customer privacy and data protection aligns perfectly with Dr. Li’s expertise. Her work on human-centered AI emphasizes the importance of safeguarding sensitive information while maintaining accountability. With a proven ability to develop AI systems that are both innovative and ethical, Dr. Li offers great insight into designing solutions that protect customer data and ensure compliance with global privacy standards. Having her on board would reinforce the company’s commitment to protecting its customers data. 
@@ -26,12 +26,12 @@ CustServer’s core focus on customer privacy and data protection aligns perfect
 
 
 
-### **Timnit Gebru:**
+### **Timnit Gebru**
 
 Next up is Timnit Gebrus, co-founder of Black in AI, a group dedicated to pushing for more black roles in AI development. Her experience in working with algorithmic bias in AI which would be helpful in developing our AI to be fair and reduce bias. She has proven that many major tech companies were using facial recognition AIs that had bias in darker skinned faces than lighter skin faces. Using her knowledge, we can reduce any and all potential bias in our own AI. Another reason we want her on our board is because she already has experience of being on an AI ethics team, specifically for Google. She is one of the most outspoken people regarding bias in AI, as well as accountability for the people training them. We hope that using her experience and expertise will be a benefit for our board by helping us develop a less biased AI than we otherwise would. 
 
 
 
-### **Wendell Wallach:**
+### **Wendell Wallach**
 Finally, we have Wendell Wallach; a well-known scholar, ethicist, and author of Moral Machines: Teaching Robots Right From Wrong, a key book about the ethical challenges of artificial intelligence. Over the years, Wallach has researched how AI can be designed to make decisions that are ethically sound. His research covers a variety of topics, including AI ethics, robotics, and neuroethics. For CustServer, Wallach’s expertise would be crucial in making sure that its AI system not only works efficiently but also follows ethical guidelines that protect both customers and small business owners. With CustServer’s focus on customer data, it’s vital that the company ensures its AI systems are transparent, fair, and free from bias. Wallach can help guide CustServer in making sure that these systems respect user rights and don’t discriminate. He has emphasized that AI systems should be explainable, so people can understand how decisions are made, especially when those decisions affect privacy or fairness. Wallach’s guidance would help CustServer design systems that not only perform their intended tasks but also ensure that both customers and business owners know how and why their data is being used.
 One of Wallach’s main areas of expertise is in the concept of "moral agency" in machines. For CustServer, this could mean ensuring that its AI systems handle customer inquiries not only with efficiency but also in a way that respects fairness, empathy, and non-bias. Wallach’s contributions would help CustServer avoid the risks of algorithmic bias or unfair treatment, ensuring that the AI systems treat all customers equitably, regardless of their background.
