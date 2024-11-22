@@ -12,7 +12,7 @@ References:
 
 [6] IEEE. 2024. P7-8: IEEE Policy on Corporate Governance.
 
-[7]
+[7] Stanford|Profiles
 
 [8]
 
