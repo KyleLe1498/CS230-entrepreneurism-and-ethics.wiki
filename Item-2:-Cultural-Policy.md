@@ -1,4 +1,4 @@
-**A. Core Values**
+## **A. Core Values**
 
 We view this company as a company that advocates or supports small businesses, which struggle with the monopolization and scaling advantage large companies can utilize as they monopolize an industry, which our business can eliminate a large factor or aspect that small businesses have to worry about or cannot compete with in a effective equivalence while being financially realistic. As such, our core values are creating a customer service that we have little to no reason to alter or affect the company's business once we successful launch the project for them, and allowing them to control the service with little difficulty or interaction with us to keep their confidentiality as a business to the maximum. Once we successfully launch the project for the customer, we would be proud as a company to not be thought of or little interaction between our businesses, as our service should be hands off once completed. 
 
