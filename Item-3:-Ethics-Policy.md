@@ -16,7 +16,7 @@ Ai will be constantly monitored and improved to ensure its performance remains a
 
 
 
-## **B. Board:**
+# **B. Board:**
 
 ### **Dr. Fei-Fei Li**
 
