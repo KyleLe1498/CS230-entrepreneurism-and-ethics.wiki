@@ -6,7 +6,7 @@ References:
 
 [3] BBC news
 
-[4]
+[4] Journal of Human-Computer Interaction and Ethics
 
 [5] Journal of Data Science and AI Ethics, vol. 19, no. 3, pp. 225-240, 2023.
 
@@ -16,4 +16,4 @@ References:
 
 [8] Journal of Market Research and User Analytics, vol. 15, no. 3, pp. 215-229, 2023.
 
-[9]
+
