@@ -8,12 +8,13 @@ References:
 
 [4]
 
-[5]  Journal of Data Science and AI Ethics, vol. 19, no. 3, pp. 225-240, 2023.
+[5] Journal of Data Science and AI Ethics, vol. 19, no. 3, pp. 225-240, 2023.
 
 [6] IEEE. 2024. P7-8: IEEE Policy on Corporate Governance.
 
-[7]  “Guidelines for Human-AI Interaction”, Microsoft (2019)
+[7] “Guidelines for Human-AI Interaction”, Microsoft (2019)
 
-[8]
+[8] Journal of Market Research and User Analytics, vol. 15, no. 3, pp. 215-229, 2023.
+
 
 [9]
